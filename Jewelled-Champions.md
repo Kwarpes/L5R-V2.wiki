@@ -10,4 +10,4 @@
 
  - (current) Topaz Champion
 
-[Jewelled Champions](https://github.com/Kwarpes/L5R-V2/wiki/Jewelled-Champions)
+[Back to the Home page](https://github.com/Kwarpes/L5R-V2/wiki)
