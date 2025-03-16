@@ -6,4 +6,4 @@
 
 [[Seppun Family]]
 
-[Back to the Clans page](https://github.com/Kwarpes/L5R/wiki/Clans)
+[Back to the Clans page](https://github.com/Kwarpes/L5R-V2/wiki/Clans)
