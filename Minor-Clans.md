@@ -1,19 +1,17 @@
-[[Badger Clan]]
+[[Badger Clan]] - Ichiro Family - Unarmed Bushi
 
-[[Centipede Clan]]
+[[Centipede Clan]] - Moshi Family - Powerful Shugenja
 
-[[Dragonfly Clan]]
+[[Dragonfly Clan]] - Tonbo Family - Dragon Diplomats
 
-[[Fox Clan]]
+[[Fox Clan]] - Kitsune Family - Spirit Shugenja
 
-[[Falcon Clan]]
+[[Hare Clan]] - Usagi Family - Anti-Maho
 
-[[Hare Clan]]
+[[Mantis Clan]] - Yoritomo Family - Biggest Minor, not a Great yet.
 
-[[Mantis Clan]]
+[[Sparrow Clan]] Suzume Family - Storytellers
 
-[[Sparrow Clan]]
-
-[[Tortoise Clan]]
+[[Tortoise Clan]] - Kasuga Family - Smuggles and Spies
 
 [Back to the Clans page](https://github.com/Kwarpes/L5R-V2/wiki/Clans)
