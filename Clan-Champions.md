@@ -1,15 +1,15 @@
 [[Hida Okura]] - Crab Champion
 
-[Doji - Crane Champion
+[[Doji Yasu]]- Crane Champion
 
-[Togashi - Dragon Champion
+[[Togashi Benji]] - Dragon Champion
 
-[Akodo - Lion Champion
+[[Akodo Noritame]]- Lion Champion
 
-[Shiba - Phoenix Champion
+[[Shiba Kiyo]] - Phoenix Champion
 
-[Bayuchi - Scorpion Champion
+[[Bayuchi Natsume]] - Scorpion Champion
 
-[Shinjo - Unicorn Champion
+[[Shinjo Fukuno]]- Unicorn Champion
 
-[Back to the Important Roles page](https://github.com/Kwarpes/L5R-V2/wiki/Important-People)
+[Back to the Important People page](https://github.com/Kwarpes/L5R-V2/wiki/Important-People)
