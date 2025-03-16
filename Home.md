@@ -1,5 +1,5 @@
 Welcome to the L5R Home Page!
 
-[[Clan]]
+[[Clans]]
 
 [[Events]]
