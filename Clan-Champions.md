@@ -10,6 +10,6 @@
 
 [[Bayuchi Natsume]] - Scorpion Champion
 
-[[Shinjo Fukuno]]- Unicorn Champion
+[[Shinjo Fukuno]] - Unicorn Champion
 
 [Back to the Important People page](https://github.com/Kwarpes/L5R-V2/wiki/Important-People)
