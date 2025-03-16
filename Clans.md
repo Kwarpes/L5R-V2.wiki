@@ -6,8 +6,6 @@
 
 [[Lion]]
 
-[[Mantis]]
-
 [[Phoenix]]
 
 [[Scorpion]]
