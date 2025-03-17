@@ -15,3 +15,5 @@
 [[Imperial Families Daimyos]]
 
 [[Minor Clans Daimyos]]
+
+[Back to the Important People page](https://github.com/Kwarpes/L5R-V2/wiki/Important-People)
