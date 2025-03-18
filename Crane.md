@@ -10,4 +10,6 @@ The Courtiers
 
 [Back to the Clans page](https://github.com/Kwarpes/L5R-V2/wiki/Clans)
 
-Ever since the beginning of the Empire, the Crane have been extremely well liked by the Imperials for many reasons, one of them being their sweet words and well-dressed Samurai. While many Clans are envious of the benefits the Crane have received, it is hard to dispute the sheer amount of work they have put into building the Culture, Politics and Economy of the Empire. 
+Being the Great Clan with the most trading ports, some of the most fertile lands, and a strong relationship with the Imperials, it is not a surprise that the Crane control much of the Economic, Political and Cultural impacts throughout the empire.
+
+The Crane are particularly well known for their Courtiers, Artisans and Duellists
