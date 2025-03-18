@@ -14,4 +14,6 @@ The Defenders
 
 [Back to the Clans page](https://github.com/Kwarpes/L5R-V2/wiki/Clans)
 
-The Crab Clan has embraced the role of defending the empire from threats to the South and South West of the empire, primarily from the Shadowlands. To do this, their extremely skilled Kaiu engineers designed, constructed and now maintain the Great Carpenter Wall, while specialising in Siege tactics to defeat the massive foes and armies that the Shadowlands have previously and constantly throw at them. 
+The Crab are a large, stoic people. The refinement that the other clans enjoy is thanks to the Crab who prevent the threats from the Shadowlands reaching the Emerald Empire, and have little patience for courts and empty promises. The way of the Crab is hard, but this gives them their great strength.
+
+The Crab are particularly well known for their Bushi and Engineering.
