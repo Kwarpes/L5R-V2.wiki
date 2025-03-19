@@ -6,6 +6,8 @@ Year 23: Otosan Uchi's imperial palace is finished. Kakita becomes the first Eme
 
 Year 33: The War against Fu Leng begins.
 
+Year 36: The Yogo leave the Phoenix and join the Scorpion.
+
 Year 42: The Day Of Thunder. Binding of Fu Leng. The Beginning of Shinseism. 
 
 Year 45: The Ki-Rin (Unicorn) leave Rokugan to explore the world. 
