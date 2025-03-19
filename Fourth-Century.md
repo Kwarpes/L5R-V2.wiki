@@ -1,3 +1,5 @@
+Year 353: Lion-Phoenix war.
+
 Year 375: Hantei Fujiwa personally assists the Crab after the shadowlands besiege Shio Hiruma.
 
 Year 387: The Yasuki leave the Crane and join the Crab.
