@@ -8,4 +8,6 @@ Year 440-441: Dragon-Crab war.
 
 Year 442: Ki-Rin become the Unicorn.
 
+Year 499: Iuchiban begins researching Maho.
+
 [Back to the Timeline page](https://github.com/Kwarpes/L5R-V2/wiki/Timeline)
