@@ -12,6 +12,6 @@ Magistrate - Police of a certain topic. Clan Magistrates police that clan. Emera
 
 Nemurani - Magical artifacts, sometimes sentient. Anything from blades to a pair of origami birds.
 
-Yoriki - Chief assistants to Magistrates.
+Yoriki - Chief assistants to Magistrates. Don't have to be of the same clan. Can be appointed by a Magistrate's superior, A Chief Magistrate.
 
 [Back to the Home page](https://github.com/Kwarpes/L5R-V2/wiki)
