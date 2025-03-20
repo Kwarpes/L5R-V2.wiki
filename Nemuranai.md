@@ -1,4 +1,4 @@
-[[Player Nemurani]]
+[[Player Nemuranai]]
 
 Blessed Mirror - Given to the Ki-Rin to speak with the Emperor. Broken to save them. Proved their heritage to the Phoenix.
 
