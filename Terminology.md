@@ -4,7 +4,7 @@ Clan Champion - The Clan daimyo, and usually the Family daimyo (sometimes not fo
 
 Daimyo - Title of a samurai who had other samurai sworn to his service. Clan daimyo, family daimyo, and provincial daimyo.
 
-Daisho - The set of Katana (honour) and Wakizashi (soul, the sign of a Samurai). 
+Daisho - The set of Katana (soul) and Wakizashi (honour. the sign of a Samurai). 
 
 Doshin - Assistants to Yoriki. Could be Peasants or Samurai
 
