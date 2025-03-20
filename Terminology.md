@@ -1,7 +1,13 @@
-Clan Champion - Typically the Best of the Best for that clan (Lion's greatest general, Crane's greatest courtier etc etc).
+Blood Feud - A continuous "War" between 2 members or even 2 families from different clans. Needs both sides to sign it. Most famous: Kakita and Matsu.
 
-Daimyo - Typically the highest ranking official in a specific domain, and therefore in charge of it (such as Family or a City.)
+Clan Champion - The Clan daimyo, and usually the Family daimyo (sometimes not for the Lion). Has absolute power over their clan (except the Phoenix)
+
+Daimyo - Title of a samurai who had other samurai sworn to his service. Clan daimyo, family daimyo, and provincial daimyo.
+
+Doshin - Assistants to Yoriki. Could be Peasants or Samurai
 
 Nemurani - Magical artifacts, sometimes sentient. Anything from blades to a pair of origami birds.
+
+Yoriki - Chief assistants to Magistrates.
 
 [Back to the Home page](https://github.com/Kwarpes/L5R-V2/wiki)
