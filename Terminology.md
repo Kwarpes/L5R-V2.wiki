@@ -12,7 +12,7 @@ Governor - Appointed official for a City, Town, District or Provenance. Put in p
 
 Magistrate - Police of a certain topic. Clan Magistrates police that clan. Emerald Magistrates police the empire as a whole. Jade Magistrates police Magic. 
 
-Nemurani - Magical artifacts, sometimes sentient. Anything from blades to a pair of origami birds.
+Nemuranai - Magical artifacts, sometimes sentient. Anything from blades to a pair of origami birds.
 
 Ronin - Clan-less Samurai. Kicked out, disgraced, or born into it. Still follow Bushido. May have wooden Daisho and use a different weapon.
 
