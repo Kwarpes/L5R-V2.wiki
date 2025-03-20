@@ -4,4 +4,6 @@ Welcome to the L5R Home Page!
 
 [[Important People]]
 
-[[Timeline]]
+[[Timeline/Lore]]
+
+[[Terminology]]
