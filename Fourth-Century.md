@@ -1,4 +1,4 @@
-Year 353: Lion-Phoenix war.
+Year 353: Lion-Phoenix battle of Victory With No Strike
 
 Year 375: Hantei Fujiwa personally assists the Crab after the shadowlands besiege Shio Hiruma.
 
