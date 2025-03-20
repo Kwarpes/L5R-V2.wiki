@@ -6,6 +6,10 @@ Daimyo - Title of a samurai who had other samurai sworn to his service. Clan dai
 
 Doshin - Assistants to Yoriki. Could be Peasants or Samurai
 
+Governor - Appointed official for a City, Town, District or Provenance. Put in power by their Daimyo. 
+
+Magistrate - Police of a certain topic. Clan Magistrates police that clan. Emerald Magistrates police the empire as a whole. Jade Magistrates police Magic. 
+
 Nemurani - Magical artifacts, sometimes sentient. Anything from blades to a pair of origami birds.
 
 Yoriki - Chief assistants to Magistrates.
